@@ -1,0 +1,15 @@
+id = "kotlin-lsp"
+name = "Kotlin (kotlin-lsp)"
+version = "0.1.0"
+schema_version = 1
+authors = ["kanghyojun"]
+description = "Kotlin language support powered by JetBrains' official Kotlin LSP (kotlin-lsp)."
+repository = "https://github.com/kanghyojun/kotlin-lsp-zed"
+
+[language_servers.kotlin-lsp]
+name = "Kotlin LSP"
+language = "Kotlin"
+
+[grammars.kotlin]
+repository = "https://github.com/fwcd/tree-sitter-kotlin"
+commit = "4e909d6cc9ac96b4eaecb3fb538eaca48e9e9ee9"
